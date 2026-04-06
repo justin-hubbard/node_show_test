@@ -1,0 +1,112 @@
+.topic-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.topic-nav { margin-bottom: 2.5rem; }
+
+.back-btn {
+  font-size: 0.9rem;
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.55;
+  transition: opacity 0.2s;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.4rem 0.9rem;
+  border-radius: 4px;
+}
+
+.back-btn:hover { opacity: 1; }
+
+.topic-header { margin-bottom: 3rem; }
+
+.topic-title {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 800;
+  margin: 0 0 0.75rem;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.topic-description {
+  font-size: 1.1rem;
+  opacity: 0.55;
+  margin: 0;
+  max-width: 55ch;
+}
+
+.empty-state {
+  opacity: 0.4;
+  font-size: 0.95rem;
+  margin-top: 2rem;
+}
+
+.topic-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.project-card:hover {
+  border-color: var(--accent, white);
+  transform: translateY(-2px);
+}
+
+.pc-preview {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #111;
+}
+
+.pc-preview-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1a1a1a 0%, #111 100%);
+}
+
+.pc-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.project-card:hover .pc-preview img { transform: scale(1.03); }
+
+.pc-info {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.pc-title { font-size: 1rem; font-weight: 600; }
+.pc-desc { font-size: 0.85rem; opacity: 0.5; line-height: 1.4; }
+
+.pc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.5rem;
+}
+
+.pc-tag {
+  font-size: 0.7rem;
+  opacity: 0.4;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.15rem 0.5rem;
+  border-radius: 99px;
+}
