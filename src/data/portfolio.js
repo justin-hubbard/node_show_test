@@ -30,7 +30,7 @@ export const projects = [
     tags: ["p5.js", "generative"],
     // Path to your sketch file inside /public/sketches/
     // The sketch must use the "instance mode" adapter — see P5Wrapper docs
-    sketchFile: "/sketches/example-sketch.js",
+    sketchFile: process.env.PUBLIC_URL + "/sketches/example-sketch.js",
     type: "p5",
   },
   {
